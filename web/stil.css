@@ -1,0 +1,66 @@
+/* Applique une image en arrière-plan */
+body {
+    font-family: Arial, sans-serif;
+    background: url("foto/imaj1.png") no-repeat center center fixed;
+    background-size: cover;
+    margin: 0;
+    padding: 0;
+}
+
+/* Container du formulaire */
+.login-container {
+    width: 400px;
+    margin: 80px auto;
+    padding: 25px;
+    background-color: rgba(255, 255, 255, 0.9); /* Laisse le fond légèrement transparent */
+    border-radius: 15px;
+    box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.3);
+    text-align: center;
+}
+
+/* Logo */
+.logo {
+    width: 120px;
+    margin-bottom: 10px;
+}
+
+/* Titre */
+h1 {
+    margin-bottom: 20px;
+    color: #2E2E2E;
+}
+
+/* Section rôles */
+.roles {
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: space-around;
+}
+
+/* Champs du formulaire */
+input[type="text"],
+input[type="password"] {
+    width: 90%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #aaa;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+/* Bouton de connexion */
+button {
+    width: 90%;
+    padding: 10px;
+    margin-top: 10px;
+    background-color: #00AFC6;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #008CA3;
+}

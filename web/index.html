@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Connexion - Hôpital La Paix</title>
+    <link rel="stylesheet" href="stil.css">
+</head>
+<body>
+    <div class="login-container">
+        <img src="foto/imaj.png" alt="Logo Hôpital" class="logo">
+        <h1>HÔPITAL LA PAIX</h1>
+
+        <form action="LoginServlet" method="post">
+            <!-- Rôles -->
+        <div class="roles">
+    <label><input type="radio" name="role" value="Médecin" required> Médecin</label>
+    <label><input type="radio" name="role" value="Patient" required> Patient</label>
+</div>
+
+            <!-- Nom utilisateur -->
+            <input type="text" name="username" placeholder="👤 Nom d'utilisateur" required>
+
+            <!-- Mot de passe -->
+            <input type="password" name="password" placeholder="🔑 Mot de passe" required>
+
+            <!-- Bouton -->
+            <button type="submit">🔓 Connexion</button>
+        </form>
+    </div>
+</body>
+</html>

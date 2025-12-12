@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Connexion - Hôpital La Paix</title>
+    <link rel="stylesheet" href="stil.css">
+</head>
+<body>
+    <div class="login-container">
+        <img src="foto/imaj.png" alt="Logo Hôpital" class="logo">
+        <h1>HÔPITAL LA PAIX</h1>
+
+        <!-- Affichage d'un message d'erreur -->
+        <%
+            String error = request.getParameter("error");
+            if (error != null) {
+                if ("1".equals(error)) {
+                    out.print("<p style='color:red;'>Nom d'utilisateur ou mot de passe incorrect</p>");
+                } else if ("2".equals(error)) {
+                    out.print("<p style='color:red;'>Erreur de connexion à la base de données</p>");
+                }
+            }
+        %>
+
+        <form action="LoginServlet" method="post">
+            <div class="roles">
+                <label><input type="radio" name="role" value="Personnel" checked> Personnel</label>
+                <label><input type="radio" name="role" value="Médecin"> Médecin</label>
+                <label><input type="radio" name="role" value="Patient"> Patient</label>
+            </div>
+
+            <input type="text" name="username" placeholder="👤 Nom d'utilisateur" required>
+            <input type="password" name="password" placeholder="🔑 Mot de passe" required>
+            <button type="submit">🔓 Connexion</button>
+        </form>
+    </div>
+</body>
+</html>
